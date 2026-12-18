@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "translate": "ender_pouch.config.title",
+    "fallback": "【 Ender Pouch Config 】"
+  },
+  "actions": [
+		{
+      "label": {"translate":"ender_pouch.config.set_capacity.label","fallback":"Set Max Capacity"},
+      "tooltip": {
+        "translate":"ender_pouch.config.set_capacity.tooltip",
+        "fallback":"Sets a max capacity for Ender Pouch storage."
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "ender_pouch:set_capacity"
+      }
+    },
+    {
+      "label": {"translate":"ender_pouch.config.release_items.label","fallback":"Release All Items"},
+      "tooltip": {
+        "translate":"ender_pouch.config.release_items.tooltip",
+        "fallback":"Dumps every stored item into the ground, from every player's Ender Pouch storage."
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ender_pouch:config/release_items"
+      }
+    },
+    {
+      "label": {"translate":"ender_pouch.config.clear_data.label","fallback":"Clear All Data"},
+      "tooltip": {
+        "translate":"ender_pouch.config.clear_data.tooltip",
+        "fallback":"Erases all data, including stored items."
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ender_pouch:config/clear_data"
+      }
+    }
+	],
+  "exit_action": {
+    "label": {"translate": "gui.back"},
+    "width": 200
+  }
+}

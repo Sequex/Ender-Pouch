@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {"translate":"ender_pouch.set_capacity.title","fallback":"Set Max Ender Pouch Capacity"},
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+				"translate": "ender_pouch.set_capacity.desc",
+				"fallback": "Sets a max capacity for Ender Pouches.\nCurrently stored items are not affected.\nSet to 0 or less for infinite capacity."
+			},
+      "width": 300
+    }
+  ],
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "amount",
+      "label": {
+        "translate": "ender_pouch.set_capacity.label",
+        "fallback": "Set new max capacity"
+      },
+      "width": 50,
+      "initial": "25",
+      "max_length": 3
+    }
+  ],
+  "yes": {
+    "label": {"translate": "gui.continue"},
+    "width": 150,
+    "action": {
+      "type": "dynamic/run_command",
+      "template": "function ender_pouch:config/set_capacity {amount:$(amount)}"
+    }
+  },
+  "no": {
+    "label": {"translate": "gui.cancel"},
+    "width": 150
+  }
+}

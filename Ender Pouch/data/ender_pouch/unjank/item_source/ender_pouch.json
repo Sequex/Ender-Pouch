@@ -1,0 +1,5 @@
+{
+  "type": "unjank:loot",
+  "loot": "ender_pouch:ender_pouch",
+  "after": {"items": "minecraft:black_bundle"}
+}

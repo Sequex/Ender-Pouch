@@ -1,0 +1,1 @@
+dialog show @s ender_pouch:config
