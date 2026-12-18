@@ -1,0 +1,34 @@
+{
+    "ender_pouch.item.name": "エンダーポーチ",
+        "ender_pouch.item.desc.1": "このバンドルに入れたアイテムは異次元に保管される。",
+        "ender_pouch.item.desc.2": "エンダーポーチを手に持つ状態でエンダーチェストを%sすると、保管アイテムを1つ解放する。",
+        "ender_pouch.item.desc.3": "（スニーク中に%sすると、すべてのアイテムを解放）",
+    "ender_pouch.empty": "エンダーポーチの保管次元にアイテムがありません！",
+    "ender_pouch.capacity_full": "エンダーポーチの保管次元がいっぱいです！ is full!",
+    "ender_pouch.reject_item": "このアイテムはエンダーポーチの保管次元に送れません！",
+    "ender_pouch.release": "エンダーポーチの保管次元の中のすべてのアイテムは解放されました！",
+
+    "ender_pouch.about.title": "エンダーポーチ",
+    "ender_pouch.about.desc": "エンダーチェストにアイテムを保管できるバンドル\n「エンダーポーチ」を追加するデータパック",
+    "ender_pouch.about.issues": "バグ報告",
+    "ender_pouch.about.config": "設定…",
+
+    "ender_pouch.config.title": "【 エンダーポーチ設定 】",
+    "ender_pouch.config.set_capacity.label": "最大容量を設定",
+    "ender_pouch.config.set_capacity.tooltip": "エンダーポーチ保管次元の最大容量を設定する",
+    "ender_pouch.config.release_items.label": "すべてのアイテムを解放",
+    "ender_pouch.config.release_items.tooltip": "全プレイヤーの保管アイテムをすべてドロップする",
+    "ender_pouch.config.clear_data.label": "すべてのデータを削除",
+    "ender_pouch.config.clear_data.tooltip": "保管アイテムを含むすべてのデータを削除する",
+    "ender_pouch.config.notif.set_capacity": "[エンダーポーチ] 保管次元の最大量を%1$sに設定されました！ (前は%2$s)",
+    "ender_pouch.config.notif.release_items": "[エンダーポーチ] %sによって、全プレイヤーの保管アイテムがドロップされました!",
+    "ender_pouch.config.notif.clear_data": "[エンダーポーチ] すべてのデータは削除されました！このデータパックはワールドフォルダーから安全に削除できます",
+    "ender_pouch.set_capacity.title": "エンダーポーチの最大容量を設定",
+    "ender_pouch.set_capacity.desc": "エンダーポーチの最大容量を設定します\n既に保管されているアイテムに影響はありません\n0以下に設定すると最大容量は無制限（∞）になります",
+    "ender_pouch.set_capacity.label": "新しい最大容量を設定",
+
+    "subtitles.ender_pouch.item.pocket_fail": "アイテムがエンダーポーチに拒否する",
+    "subtitles.ender_pouch.item.pocket": "アイテムがエンダーポーチに保管される",
+    "subtitles.ender_pouch.item.release_all": "アイテムが解放される",
+    "subtitles.ender_pouch.item.release_one": "アイテムが解放される"
+}

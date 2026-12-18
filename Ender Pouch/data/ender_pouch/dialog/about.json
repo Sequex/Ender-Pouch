@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {"translate":"ender_pouch.about.title","fallback":"Ender Pouches"},
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+				"translate": "ender_pouch.about.desc",
+				"fallback": "Adds the Ender Pouch—a bundle that stores items in a pocket dimension,\nretrievable from your Ender Chest."
+			},
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "v1.1.0\nBy Sequex and PearUhDox",
+        "color": "gray"
+      },
+      "width": 300
+    }
+  ],
+  "actions": [
+    {
+      "label": "Smithed",
+      "action": {
+        "type": "open_url",
+        "url": "https://smithed.net/packs/ender-pouch"
+      }
+    },
+    {
+      "label": {"translate":"ender_pouch.about.issues","fallback":"Issues"},
+      "action": {
+        "type": "open_url",
+        "url": "https://github.com/Sequex/Ender-Pouch/issues"
+      }
+    },
+    {
+      "label": {"translate":"ender_pouch.about.config","fallback":"Config..."},
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "ender_pouch:config"
+      }
+    }
+  ],
+  "exit_action": {
+    "action": {
+      "type": "show_dialog",
+      "dialog": "smithed:data_packs"
+    },
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}
