@@ -4,7 +4,7 @@
         "ender_pouch.item.desc.2": "エンダーポーチを手に持つ状態でエンダーチェストを%sすると、保管アイテムを1つ解放する。",
         "ender_pouch.item.desc.3": "（スニーク中に%sすると、すべてのアイテムを解放）",
     "ender_pouch.empty": "エンダーポーチの保管次元にアイテムがありません！",
-    "ender_pouch.capacity_full": "エンダーポーチの保管次元がいっぱいです！ is full!",
+    "ender_pouch.capacity_full": "エンダーポーチの保管次元がいっぱいです！",
     "ender_pouch.reject_item": "このアイテムはエンダーポーチの保管次元に送れません！",
     "ender_pouch.release": "エンダーポーチの保管次元の中のすべてのアイテムは解放されました！",
 
